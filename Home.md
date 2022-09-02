@@ -23,3 +23,26 @@ Página principal. Onde são escolhidos os quizzes ou direcionado para página d
 Página dos quizzes. Após escolhido o quizz na página principal, o usuário é enviado para cá para iniciar o quizz.
 <h4>Layout 3</h4>
 Página de criação de novos quizzes.
+
+<h3>01/09/2022</h3>
+
+<h4>Listagem dos quizzes</h4>
+Listagem dos quizzes armazenados na api
+
+<h4>Navegação após finalizar quizz</h4>
+O usuário pode voltar para página inicial ou refazer o quizz após término
+
+<h4>Finalização do quizz</h4>
+Mostra a pontuação e nível do usuário
+
+<h4>Botão de criação de quizzes</h4>
+Botão que leva o usuário à área de criação de quizzes
+
+<h4>Informações básicas da criação de quizzes</h4>
+Título, qtd de perguntas e níveis do quizz
+
+<h4>Perguntas do quizz</h4>
+Teste de validade das perguntas iniciado.
+
+
+<h3>02/09/2022</h3>
